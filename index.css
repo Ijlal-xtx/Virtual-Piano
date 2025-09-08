@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(242, 242, 242);
+  flex-direction: column;
+  font-family: sans-serif;
+}
+.piano {
+  width: 1250px;
+  height: 400px;
+  background-color: #353535;
+  margin-top: 50px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  user-select: none;
+}
+.piano-keyContainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  position: relative;
+}
+.key {
+  border-right: 2px solid rgb(95, 95, 95);
+  cursor: pointer;
+}
+.heading {
+  font-size: 3rem;
+  margin-top: 20px;
+}
+.key-white {
+  background-color: white;
+  height: 200px;
+  width: 60px;
+  border-radius: 0px 0px 10px 10px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  font-size: 1rem;
+  padding-bottom: 20px;
+}
+.key-white:hover {
+  background-color: rgb(220, 220, 220);
+}
+.key-white:active{
+    transform: scaleX(0.93);
+}
+.key-black:active{
+    transform: scaleX(0.93);
+}
+.key-black {
+  background-color: #212121;
+  height: 120px;
+  width: 25px;
+  border-radius: 0px 0px 10px 10px;
+  position: absolute;
+  top: 0px;
+}
+.key-black:hover {
+  background-color: #353535;
+}
+.feedback{
+    width: 50%;
+    padding: 30px;
+    margin-bottom: 30px;
+    height: 120px;
+    color: white;
+    background-color: rgb(40, 40, 40);
+    display: flex;
+    gap: 100px;
+    box-shadow: inset 0 0 20px rgba(135, 135, 135, 0.5);
+    border-radius: 20px;
+}
+.show-current-key{
+   color: orangered;
+   font-weight: bold;
+   height: 80px;
+   display: flex;
+   justify-content: center;
+   width: 20%;
+   align-items: center;
+}
+.show-all-keys{
+ color: white;
+ scrollbar-width: none;
+ overflow-y: auto;
+ font-size: 1rem;
+ white-space: normal;
+ overflow-wrap: anywhere;
+ line-height: 20px;
+ letter-spacing: 4px;
+ color: rgb(202, 202, 202);
+ text-align: justify;
+}
+.show-current-char{
+     color: orangered;
+     font-weight: bold;
+}
+.feedback .pressed{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 2rem;
+}
